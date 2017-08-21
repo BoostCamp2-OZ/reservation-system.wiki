@@ -34,3 +34,9 @@ Web Performance
 * Google PageSpeed: https://developers.google.com/speed/pagespeed/
 * Google PageSpeed guide: https://developers.google.com/speed/docs/insights/about
 * Steve Sourders blog: https://stevesouders.com/
+
+* [your website design should load in 4seconds](https://www.hobo-web.co.uk/your-website-design-should-load-in-4-seconds/)
+* [how to achieve 100/100 in google page speed](https://moz.com/blog/how-to-achieve-100100-with-the-google-page-speed-test-tool)
+* [웹 성능 최적화의 오늘과 내일](http://www.dbpia.co.kr/Journal/ArticleDetail/NODE01842945)
+* [웹 사이트 속도 개선 방법](http://nuts84.tistory.com/25)
+* [웹사이트에 부스트를 달아보자!](https://www.slideshare.net/heungrae_kim/jco-frontend)
