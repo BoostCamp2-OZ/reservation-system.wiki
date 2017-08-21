@@ -11,5 +11,10 @@
     * 주요 리소스 개수 최소화: 리소스 제거, 다운로드 지연, 비동기로 표시 등.
     * 주요 바이트 수를 최적화하여 다운로드 시간 절약(왕복 횟수).
     * 남은 주요 리소스를 로드하는 순서 최적화: 최대한 빨리 모든 주요 자산을 다운로드하여 주요 경로 길이 단축.
+    * 위와 같은 최적화하는 방법중에 하나로 제시되어있는 것을 봤는데요, script의 lazy-loading이나 페이지당 최소화하는 리소스들을 로딩하는 방법이 궁금합니다. 저희가 진행했던 reservation-service 프로젝트에서 적용 할 수 있는 방법이 있을까요?
 * #### Gzip Compression Level은 어느정도가 적당한 것인가요?
 * #### 하드웨어 가속을 사용하면 좋은 이점이 어떤 것이 있을까요? 하드웨어 가속을 무분별하게 사용하면 오히려 해가된다고 하는데, 정확하게 어떤 부분에서 해가 되는 것인가요? (eg.Component Flicking Component에서 Hardware acceleration 옵션을 끄고 켤 수 있는것을 봤습니다)
+* #### 프로그레시브 렌더링 (Progresive Rendering)이란? 
+    * lazy-loading
+    * Prioritizing visible content
+    * 우선순위 visible content를 메기는 방법?
