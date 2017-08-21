@@ -1,6 +1,6 @@
 Web Performance
 ===============
-* Performance의 중요성
+* [Performance의 중요성](https://github.com/BoostCamp2-OZ/reservation-system/wiki/Performance%EC%9D%98-%EC%A4%91%EC%9A%94%EC%84%B1)
 * Web Page 표시의 병목
 * HTTP 와 Connection Pool
 * HTTPS/HTTP2
