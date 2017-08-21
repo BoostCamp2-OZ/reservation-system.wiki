@@ -4,7 +4,7 @@
 
 이상적인 속도 초당 60 프레임
 
-![](C:/Users/sollip/Desktop/블로그/progressive-rendering.png)
+![](progressive-rendering.png)
 
 # Constructing the Object Model
 [Constructing the Object Model](https://developers.google.com/web/fundamentals/performance/critical-rendering-path/constructing-the-object-model?hl=ko)
