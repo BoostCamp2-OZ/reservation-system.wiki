@@ -1,1 +1,36 @@
-Welcome to the reservation-system wiki!
+Web Performance
+===============
+* Performance의 중요성
+* Web Page 표시의 병목
+* HTTP 와 Connection Pool
+* HTTPS/HTTP2
+* If-modified-since
+* Expire
+* Chrome 개발자 도구로 성능 측정하기
+    - Req, Server Time, Response
+    - Performance 패널
+* 렌더링 성능
+    - DOM Tree vs Render Tree
+    - Reflow, Repaint
+    - 랜더링 성능 측정하기 
+* 전송 용량 줄이기
+    - Concatenation
+    - Minification / Obfuscation
+    - Gzip
+    - Optimizing Images
+* DNS
+    - DNS Lookup 과정
+    - A, CNAME
+    - 도메인 분산 vs 도메인 통합
+
+과제
+---
+* 기존에 작성한 과제를 대상으로 성능 측정을 해보세요
+* 성능 개선 포인트를 찾아 반영하세요
+* 원하는 사이트를 대상으로 Audit을 진행해보고, 결과 리포트의 각 항목에 대해 조사 및 정리하세요
+
+참고자료
+------
+* Google PageSpeed: https://developers.google.com/speed/pagespeed/
+* Google PageSpeed guide: https://developers.google.com/speed/docs/insights/about
+* Steve Sourders blog: https://stevesouders.com/
