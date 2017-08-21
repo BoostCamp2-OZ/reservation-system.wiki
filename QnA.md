@@ -1,0 +1,1 @@
+### React, Angular가 각광 받는 이유? React에서의 특징중에 한가지인 `virtual dom`이 동작하는 원리? 
