@@ -5,7 +5,7 @@
 이상적인 속도 초당 60 프레임
 
 ![](progressive-rendering.png)
-_이미지 어떻게 넣지...._
+_마크다운... 이미지 어떻게 넣지....ㅠㅠ_
 
 # Constructing the Object Model
 [Constructing the Object Model](https://developers.google.com/web/fundamentals/performance/critical-rendering-path/constructing-the-object-model?hl=ko)
