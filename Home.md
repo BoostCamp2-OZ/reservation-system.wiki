@@ -1,7 +1,7 @@
 Web Performance
 ===============
 * [Performance의 중요성](https://github.com/BoostCamp2-OZ/reservation-system/wiki/Performance%EC%9D%98-%EC%A4%91%EC%9A%94%EC%84%B1)
-* Web Page 표시의 병목
+* Web Page 표시의 병목(https://github.com/BoostCamp2-OZ/reservation-system/wiki/Web-Page-%ED%91%9C%EC%8B%9C%EC%9D%98-%EB%B3%91%EB%AA%A9)
 * HTTP 와 Connection Pool
 * HTTPS/HTTP2
 * If-modified-since
