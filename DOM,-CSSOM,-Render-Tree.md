@@ -185,3 +185,4 @@ Critical Redering Path 최적화 작업은 이 단계를 수행할때 걸리는 
 
 
 
+[Reflow & Repaint](https://github.com/nhnent/fe.javascript/wiki/Reflow%EC%99%80-Repaint)
