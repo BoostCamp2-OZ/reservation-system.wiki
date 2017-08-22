@@ -49,21 +49,24 @@ Web Performance
 
 ### 앞으로 계획 
 
-우리 프로젝트의 문제점과 해결 패턴. 흐름을 .. 가지고 이렇게 개선.  
-문제점이 왜 일어났을까?
-외부의 use case
+우리 프로젝트의 문제점과 해결 프로젝트를 진행하면서 생겨난 이슈들에 대한 해결 방안  
+문제점이 왜 일어났을까?  
+어떠한 방법으로 해결할 수 있을까?  
+Before VS After  
+
 
 TEST 도구 : LIGHT HOUSE를 사용!  
 
 * offscreen-images (화면에 보이지 않는 이미지 요청 케이스)
 * optimize-images (압축)
-* oversize-images (이미지가 큰데, 보이는 뷰는 작다)
+* oversize-images (이미지가 큰데, 보이는 뷰는 작다. 이미지를 자른다)
 
 * speed-index (화면에서 주요 컨텐츠가 사용자가 느낄 수 있는 로드 시점)
 * text-compression (텍스트가 압축되지 않은 것 같다)
 
-option
+options
 * first-interavice
 * first-meaningful
 
-적용 해볼만한 지표고, 해외 국내 케이스, 어떤곳은 적용했는지 사례!
+국내 혹은 외국 유명사이트들을 분석해보자 !  
+외부의 사이트들은 혹시 어떠한 방법으로 해결 했는가?  
