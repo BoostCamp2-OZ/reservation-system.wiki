@@ -71,6 +71,25 @@ __애니메이션을 처리하거나, 대량의 HTML을 처리하게 되면 병�
 > 즉, CSSOM이 생성될 때까지 브라우저는 처리되는 모든 콘텐츠를 렌더링하지 않습니다.
 > 그렇기 때문에 최초 렌더링에 걸리는 시간을 최적화하려면 클라이언트에 `최대한 빠르게` 다운로드되어야 합니다.
 
+* 마지막으로, '렌더링 차단'은 브라우저가 해당 리소스에 대해 페이지의 초기 렌더링을 보류해야 하는지 여부만 나타냅니다.
+* 어느 경우든지, 비차단 리소스의 우선순위가 낮더라도 브라우저가 여전히 CSS 자산을 다운로드합니다.
+
+### Render-Blocking CSS 해결
+
+`media` 쿼리를 이용해서 `렌더링을 차단하지 않게 설정` 할수 있다.
+예를 들면, 다음과 같은 예제를 봤을 때
+```html
+<link href="style.css"    rel="stylesheet">
+<link href="style.css"    rel="stylesheet" media="all">
+<link href="portrait.css" rel="stylesheet" media="orientation:portrait">
+<link href="print.css"    rel="stylesheet" media="print">
+```
+1번은 기본 css로딩을하므로 `render-blocking css`이다.
+2번은 media query가 "all"이므로 1번과 동일하게 작동하므로 `render-blocking css`이다.
+3번과 4번은 media query가 `특정한 상황`에 제한되는 조건을 가지므로 브라우저에서는 `초기에 렌더링 될 때에` 이를 `non-blocking css`로 인식하게 된다.
+
+더 많은 Media queries를 보려면 [여기](https://developer.mozilla.org/ko/docs/Web/Guide/CSS/Media_queries)를 클릭!
+
 ### 동작 방식
 * 파서가 토큰들을 노드로 바꾼다.
 * DOM Tree가 구성되는 과정과 비슷하지만 종속적인 규칙 때문에 약간의 차이점이 있다. 
@@ -96,7 +115,7 @@ HTML처럼 CSS는 브라우저가 이해하고 처리할 수 있는 형식으로
 
 ![cssom-construction](https://github.com/BoostCamp2-OZ/reservation-system/blob/B_OZ/etc/cssom-construction.png)
 
-왜 CSSOM이 트리구조를 가질까?
+### 왜 CSSOM이 트리구조를 가질까?
 
 페이지에 있는 객체의 최종 스타일을 계산할 때 브라우저는 더욱 규체적인 규칙을 적용하는 방식으로 즉, **하향식**으로 규칙을 적용해서 계산된 스타일을 재귀적으로 세분화한다.
 (ex) body요소의 하위 경우 모든 body 스타일 적용...)
