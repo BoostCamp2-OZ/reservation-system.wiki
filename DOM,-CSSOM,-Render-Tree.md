@@ -1,13 +1,12 @@
 # Critical Rendering Path
 
-성능을 최적화하기 위해서는 HTML,CSS 및 자바스크립트 바이트를 수신한 후 렌더링된 픽셀로 변환하기 위해 필요한 처리까지, 그 사이에 포함된 중간 단계에서 어떤 일이 일어나는지 파악해야한다 이러한 단계가 바로 Criticl Rendering Path
-
+브라우저가 HTML, CSS, Javascript를 화면에 실제 픽셀로 변환하는 단계의 순서이다. 
+그 경로를 최적화 할 수 있다면, 웹성능을 향상 시킬 수 있다.
 이상적인 속도 초당 60 프레임
 
-![](progressive-rendering.png)
-_마크다운... 이미지 어떻게 넣지....ㅠㅠ_
 
 # Constructing the Object Model
+![full-processing](https://github.com/BoostCamp2-OZ/reservation-system/blob/B_OZ/etc/full-process.png)
 [Constructing the Object Model](https://developers.google.com/web/fundamentals/performance/critical-rendering-path/constructing-the-object-model?hl=ko)
 
 브라우저가 페이지를 렌더링하려면 먼저 DOM 및 CSSOM트리를 생성해야한다. 따라서, HTML및 CSS를 가능한 빨리 브라우저에 제공해야한다.
@@ -37,10 +36,12 @@ Chrome DevTools Performance를 사용해서 DOM, CSSOM 생성, 처리 비용을 
 ```
 
 이 html를 브라우저가 어떻게 처리할까?
+
+![dom-tree](https://github.com/BoostCamp2-OZ/reservation-system/blob/B_OZ/etc/dom-tree.png)
+
 ```
 바이트 -> 문자 -> 토큰 -> 노드 -> 객체 모델
 ```
-![](full-process.png)
 
 1. 변환
     - 브라우저가 HTML의 원시 바이트를 디스크나 네트워크에서 읽어와서, 해당 파일에 대해 지정된 인코딩(UTR-8)에 따라 개별 문자로 변환(Characters)
@@ -78,6 +79,8 @@ p span { display: none }
 img { float: right }
 ```
 
+![cssom-tree](https://github.com/BoostCamp2-OZ/reservation-system/blob/B_OZ/etc/cssom-tree.png)
+
 HTML 마크업 내에 인라인 스타일로 선언할 수 있지만 별도의 CSS파일로 처리할 수 있다.
 이는 디자이너는 CSS를, 개발자는 HTML에 집중 할 수 있게해준다.
 
@@ -85,7 +88,7 @@ HTML처럼 CSS는 브라우저가 이해하고 처리할 수 있는 형식으로
 ```
 바이트->문자->토큰->노드->CSSOM
 ```
-![](cssom-tree.png)
+![cssom-construction](https://github.com/BoostCamp2-OZ/reservation-system/blob/B_OZ/etc/cssom-construction.png)
 
 왜 CSSOM이 트리구조를 가질까?
 
