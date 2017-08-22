@@ -9,6 +9,7 @@
 * QnA) CDN을 이용하여 얻는 이점은 어떤 것이 있나요?
 * QnA) CRP (Critical Rendering Path) 
     * 위와 같은 최적화하는 방법중에 하나로 제시되어있는 것을 봤는데요, Progresive Rendering에서의 script의 lazy-loading이나 페이지당 최소화하는 리소스들을 로딩하는 방법이 궁금합니다. 저희가 진행했던 reservation-service 프로젝트에서 적용 할 수 있는 방법이 있을까요?
+    * `14KB`는 TCP의 특성상 한번의 왕복으로 얻을 수 있는 최대의 크기인가요?
 * QnA) Gzip Compression Level은 어느정도가 적당한 것인가요?
 * QnA) 하드웨어 가속을 사용하면 좋은 이점이 어떤 것이 있을까요? 하드웨어 가속을 무분별하게 사용하면 오히려 해가된다고 하는데, 정확하게 어떤 부분에서 해가 되는 것인가요? (eg.Component Flicking Component에서 Hardware acceleration 옵션을 끄고 켤 수 있는것을 봤습니다)
 
