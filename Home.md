@@ -42,4 +42,4 @@ Web Performance
 * [웹사이트에 부스트를 달아보자!](https://www.slideshare.net/heungrae_kim/jco-frontend)
 
 
-*[Critical Rendering Path (구글)](https://developers.google.com/web/fundamentals/performance/critical-rendering-path/?hl=ko);
+* [Critical Rendering Path (구글)](https://developers.google.com/web/fundamentals/performance/critical-rendering-path/?hl=ko);
