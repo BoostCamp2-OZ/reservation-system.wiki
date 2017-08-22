@@ -10,7 +10,7 @@ Web Performance
     - Req, Server Time, Response
     - Performance 패널
 * 렌더링 성능
-    - DOM Tree vs Render Tree
+    - [DOM Tree vs Render Tree](https://github.com/BoostCamp2-OZ/reservation-system/wiki/DOM,-CSSOM,-Render-Tree)
     - Reflow, Repaint
     - 랜더링 성능 측정하기 
 * 전송 용량 줄이기
