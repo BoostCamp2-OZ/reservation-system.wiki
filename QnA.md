@@ -14,3 +14,5 @@
     * 위와 같은 최적화하는 방법중에 하나로 제시되어있는 것을 봤는데요, Progresive Rendering에서의 script의 lazy-loading이나 페이지당 최소화하는 리소스들을 로딩하는 방법이 궁금합니다. 저희가 진행했던 reservation-service 프로젝트에서 적용 할 수 있는 방법이 있을까요?
 * #### Gzip Compression Level은 어느정도가 적당한 것인가요?
 * #### 하드웨어 가속을 사용하면 좋은 이점이 어떤 것이 있을까요? 하드웨어 가속을 무분별하게 사용하면 오히려 해가된다고 하는데, 정확하게 어떤 부분에서 해가 되는 것인가요? (eg.Component Flicking Component에서 Hardware acceleration 옵션을 끄고 켤 수 있는것을 봤습니다)
+
+* #### `<script src="app.js" async></script>`와 같이 async 키워드를 스크립트 태그에 추가하면, 스크립트가 사용 가능해질 때까지 기다리는 동안 DOM 생성을 차단하지 말라고 브라우저에 지시하여 성능이 크게 향상된다고 알고 있는데요. `async` 키워드를 쓰는 경우와 쓰지말아야 하는 경우가 있나요?
