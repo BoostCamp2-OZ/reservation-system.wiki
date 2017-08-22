@@ -2,10 +2,9 @@
 
 브라우저가 HTML, CSS, Javascript를 화면에 실제 픽셀로 변환하는 단계의 순서이다. 
 그 경로를 최적화 할 수 있다면, 웹성능을 향상 시킬 수 있다.
-이상적인 속도 초당 60 프레임
+(이상적인 속도 초당 60 프레임)
 
-
-# Constructing the Object Model
+## Constructing the Object Model
 ![full-processing](https://github.com/BoostCamp2-OZ/reservation-system/blob/B_OZ/etc/full-process.png)
 [Constructing the Object Model](https://developers.google.com/web/fundamentals/performance/critical-rendering-path/constructing-the-object-model?hl=ko)
 
@@ -19,7 +18,7 @@ DOM과 CCSOM은 서로 독립적인 데이터 구조이다.
 
 Chrome DevTools Performance를 사용해서 DOM, CSSOM 생성, 처리 비용을 수집, 점검 할 수 있다.
 
-# DOM
+## DOM Tree
 
 ```html
 <html>
@@ -65,7 +64,7 @@ HTML 마크업 처리는 HTML이 많은 경우에 약간의 시간이 걸릴 수
 
 __애니메이션을 처리하거나, 대량의 HTML을 처리하게 되면 병목 현상이 쉽게 발생할 수 있다__
 
-# CSSOM(CSS Object Model)
+## CSSOM(CSS Object Model)
 
 브라우저는 DOM을 성생하는 동안 외부 CSS스타일시트(.css)를 참조한다. 
 
@@ -85,9 +84,7 @@ HTML 마크업 내에 인라인 스타일로 선언할 수 있지만 별도의 C
 이는 디자이너는 CSS를, 개발자는 HTML에 집중 할 수 있게해준다.
 
 HTML처럼 CSS는 브라우저가 이해하고 처리할 수 있는 형식으로 변환되어야한다. 따라서 HTML 대신 CSS에 대해서 HTML프로세스를 반복한다.
-```
-바이트->문자->토큰->노드->CSSOM
-```
+
 ![cssom-construction](https://github.com/BoostCamp2-OZ/reservation-system/blob/B_OZ/etc/cssom-construction.png)
 
 왜 CSSOM이 트리구조를 가질까?
@@ -95,7 +92,7 @@ HTML처럼 CSS는 브라우저가 이해하고 처리할 수 있는 형식으로
 페이지에 있는 객체의 최종 스타일을 계산할 때 브라우저는 더욱 규체적인 규칙을 적용하는 방식으로 즉, **하향식**으로 규칙을 적용해서 계산된 스타일을 재귀적으로 세분화한다.
 (ex) body요소의 하위 경우 모든 body 스타일 적용...)
 
-css처리 시간 - Dev Tool에서 'Recalculate Style' 이벤트에서 확인가능
+css처리 시간 - Dev Tool에서 `Recalculate Style` 이벤트에서 확인가능
 
 # Render-Tree Construction, Layout and Paint
 [Render-Tree Construction, Layout and Paint](https://developers.google.com/web/fundamentals/performance/critical-rendering-path/render-tree-construction?hl=ko)
@@ -116,8 +113,8 @@ DOM과 CSSOM트리는 서로 독립적인 객체이다. 이 두 가지를 병합
 3. 레이아웃은 각 객체의 정확한 위치 및 크기를 계산한다.
 4. 마지막 단계는 최종 렌더링 트리에서 수행되는 페인트이며, 픽셀을 화면에 렌더링한다.
 ```
-![](render-tree-construction.png)
-(페이지 렌더링에 필요한 노드만 포함됨을 볼 수 있다...)
+![render-tree-construction](https://github.com/BoostCamp2-OZ/reservation-system/blob/B_OZ/etc/render-tree-construction.png)
+__페이지 렌더링에 필요한 노드만 포함됨을 볼 수 있다__
 
 ### 렌더링 트리 생성 순서
 1. DOM 트리의 루트에서 시작해서 표시되는 노드 각각을 트래버스 한다.(지나간다.)
@@ -126,7 +123,7 @@ DOM과 CSSOM트리는 서로 독립적인 객체이다. 이 두 가지를 병합
     - 일부 노드는 CSS를 통해 숨겨지며, 렌더링 트리에서도 생략된다. <br/>
     (위에 예시에서 span 노드는 display:none속성에 의해서 렌더링 트리에서 생략된다.)
 2. 표시된 각 노드에 대해 적절하게 일치는 CSSOM 규칙을 찾아 적용
-3. 표시된 노드를 콘텐츠 및 계산된 스타일과 함꼐 내보낸다.
+3. 표시된 노드를 콘텐츠 및 계산된 스타일과 함께 내보낸다.
 
 참고
 ```
@@ -142,7 +139,9 @@ display:none
 
 ## Layout
 
-페이지에서 각 객체의 정확한 크기와 위치를 파악하기위해서 브라우저는 렌더링 트리의 루트에서 시작해서 렌더링 트리를 트래버스한다.
+지금까지의 과정은 기기의 뷰포트 내에서 이러한 노드의 정확한 위치와 크기를 계산하지는 않았습니다.
+이것이 바로 `레이아웃` 단계이며, 경우에 따라 `Reflow`라고도 합니다.
+페이지에서 각 객체의 정확한 크기와 위치를 파악하기위해서 브라우저는 렌더링 트리의 루트에서 시작해서 렌더링 트리를 탐색한다.
 
 ```html
 <html>
@@ -156,22 +155,28 @@ display:none
     </div>
   </body>
 </html>
-
 ```
+
+![layout-viewport](https://github.com/BoostCamp2-OZ/reservation-system/blob/B_OZ/etc/layout-viewport.png)
+
+위 페이지의 본문에는 `두 가지 중첩된 div`가 포함되어 있습니다. `첫 번째(상위) div`는 노드의 표시 크기를 뷰포트 너비의 50%로 설정하며,
+상위 div에 포함된 `두 번째 div`는 해당 너비를 상위 항목 너비의 50%(즉, 뷰포트 너비의 25%)로 설정합니다.
+
 레이아웃 프로세스에서는 뷰포트 내에서 각 요소의 정확한 위치와 크기를 정확하게 캡처한 **상자 모델**이 출력된다.
 모든 상대적인 측정값은 화면에 절대적인 필셀로 변환된다.
 
-표시되는 노드와 해당 노드의 계산된 스타일 및 기하학적 형태를 파악했으므로, 이제 렌더링 트리의 각 노드를 화면의 실제 픽셀로 변환하는 **'페인팅'** 또는 **'래스터화**를 해야한다.!
+## Paint
 
-```
-Layout Event : 타임라인에서 렌더링 트리 생성, 위치 및 크기 계산을 캡쳐한다. 
-Pain, Paint Setup Event : 브라우저는 해당 이벤트를 발생시켜 렌더링 트리를 화면에 픽셀로 변환한다.
-```
+마지막으로, 이제 표시되는 노드와 해당 노드의 계산된 스타일 및 기하학적 형태에 대해 파악했으므로, 렌더링 트리의 각 노드를 화면의 실제 픽셀로 변환하는 마지막 단계로 이러한 정보를 전달할 수 있습니다. 이 단계를 흔히 '페인팅' 또는 '래스터화'라고 합니다.
+
+* Layout Event : 타임라인에서 렌더링 트리 생성, 위치 및 크기 계산을 캡쳐한다. 
+* Pain, Paint Setup Event : 브라우저는 해당 이벤트를 발생시켜 렌더링 트리를 화면에 픽셀로 변환한다.
+
 
 렌더링 트리생성, 레이아웃, 페인트 수행하는 필요한 시간은 문서의 크기, 스타일, 기기에 따라 달라진다.<br/>
 즉, 
 문서가 클수록 브라우저가 수행할 작업 많아짐
-스타일 복잡 -> 페인팅 시간 늘어남
+스타일 복잡할수록 Paint 시간 늘어남
 
 ### 브라우저 화면 렌더링 단계 정리
 1. HTML 마크업을 처리하고 DOM 트리를 빌드합니다.
