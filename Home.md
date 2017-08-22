@@ -40,3 +40,6 @@ Web Performance
 * [웹 성능 최적화의 오늘과 내일](http://www.dbpia.co.kr/Journal/ArticleDetail/NODE01842945)
 * [웹 사이트 속도 개선 방법](http://nuts84.tistory.com/25)
 * [웹사이트에 부스트를 달아보자!](https://www.slideshare.net/heungrae_kim/jco-frontend)
+
+
+*[Critical Rendering Path (구글)](https://developers.google.com/web/fundamentals/performance/critical-rendering-path/?hl=ko);
