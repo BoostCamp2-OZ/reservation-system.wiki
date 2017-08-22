@@ -23,6 +23,29 @@ Web Performance
     - A, CNAME
     - 도메인 분산 vs 도메인 통합
 
+
+우리 프로젝트의 문제점과 해결 패턴. 흐름을 .. 가지고 이렇게 개선.  
+문제점이 왜 일어났을까?  
+외부의 use case
+
+TEST  
+
+LIGHT HOUSE를 사용!  
+
+* offscreen-images (화면에 보이지 않는 이미지 요청 케이스)
+* optimize-images (압축)
+* oversize-images (이미지가 큰데, 보이는 뷰는 작다)
+
+* speed-index (화면에서 주요 컨텐츠가 사용자가 느낄 수 있는 로드 시점)
+* text-compression (텍스트가 압축되지 않은 것 같다)
+
+option
+* first-interavice
+* first-meaningful
+
+적용 해볼만한 지표고, 해외 국내 케이스, 어떤곳은 적용했는지 사례!
+
+
 과제
 ---
 * 기존에 작성한 과제를 대상으로 성능 측정을 해보세요
