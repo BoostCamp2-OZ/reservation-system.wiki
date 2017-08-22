@@ -12,7 +12,7 @@ Web Performance
 * 렌더링 성능
     - [DOM Tree vs Render Tree](https://github.com/BoostCamp2-OZ/reservation-system/wiki/DOM,-CSSOM,-Render-Tree)
     - [Reflow & Repaint](https://github.com/nhnent/fe.javascript/wiki/Reflow%EC%99%80-Repaint)
-    - 랜더링 성능 측정하기 
+    - [랜더링 성능 측정하기](https://github.com/BoostCamp2-OZ/reservation-system/wiki/%EB%9E%9C%EB%8D%94%EB%A7%81-%EC%84%B1%EB%8A%A5-%EC%B8%A1%EC%A0%95%ED%95%98%EA%B8%B0)
 * 전송 용량 줄이기
     - Concatenation
     - Minification / Obfuscation
