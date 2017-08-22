@@ -9,14 +9,13 @@
 [Constructing the Object Model](https://developers.google.com/web/fundamentals/performance/critical-rendering-path/constructing-the-object-model?hl=ko)
 
 브라우저가 페이지를 렌더링하려면 먼저 DOM 및 CSSOM트리를 생성해야한다. 따라서, HTML및 CSS를 가능한 빨리 브라우저에 제공해야한다.
-```
-HTML마크업 -> DOM으로 변환(Document Object Model)
 
-CSS 마크업 -> CSSOM으로 변환 (CSS Object Model)
-```
-DOM과 CCSOM은 서로 독립적인 데이터 구조이다.
+* HTML마크업 -> DOM으로 변환(Document Object Model)
+* CSS 마크업 -> CSSOM으로 변환 (CSS Object Model)
 
-Chrome DevTools Performance를 사용해서 DOM, CSSOM 생성, 처리 비용을 수집, 점검 할 수 있다.
+DOM과 CCSOM은 서로 독립적인 데이터 구조이다.  
+
+Chrome DevTools Performance를 사용해서 DOM, CSSOM 생성, 처리 비용을 수집, 점검 할 수 있다.  
 
 ## DOM Tree
 
@@ -91,7 +90,7 @@ img { float: right }
 ![cssom-tree](https://github.com/BoostCamp2-OZ/reservation-system/blob/B_OZ/etc/cssom-tree.png)
 
 HTML 마크업 내에 인라인 스타일로 선언할 수 있지만 별도의 CSS파일로 처리할 수 있다.
----이는 디자이너는 CSS를, 개발자는 HTML에 집중 할 수 있게해준다.---
+---이는 디자이너는 CSS를, 개발자는 HTML에 집중 할 수 있게해준다.~~
 
 HTML처럼 CSS는 브라우저가 이해하고 처리할 수 있는 형식으로 변환되어야한다. 따라서 HTML 대신 CSS에 대해서 HTML프로세스를 반복한다.
 
