@@ -17,7 +17,7 @@ Web Performance
     - Concatenation
     - Minification / Obfuscation
     - Gzip
-    - Optimizing Images
+    - [Optimizing Images](https://github.com/BoostCamp2-OZ/reservation-system/wiki/Optimize-images)
 * DNS
     - DNS Lookup 과정
     - A, CNAME
