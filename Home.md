@@ -1,6 +1,8 @@
 Web Performance
 ===============
 
+[발표 PDF 파일](https://github.com/BoostCamp2-OZ/reservation-system/blob/B_OZ/etc/web-performance-oz.pdf)
+
 우리 프로젝트의 문제점과 해결 프로젝트를 진행하면서 생겨난 이슈들에 대한 해결 방안  
 문제점이 왜 일어났을까?  
 어떠한 방법으로 해결할 수 있을까?  
