@@ -6,7 +6,7 @@
 React는 포커싱이 View에 잡혀있다.(DOM과 View가 추상화가 잘되어있다) 다이렉트로 View를 컨트롤하지 않고 해당 데이터를 컨트롤하여 View에 반영되어있다.
 
 > `virtual dom`은 view를 배치화해서 마지막에 한번으로 반영한다.
-> [React Guide](http://d2.naver.com/helloworld/9297403)
+> 자세한 설명은 [React Guide](http://d2.naver.com/helloworld/9297403)
 
 * QnA) Http1.1과 Http2.0으로 넘어오면서 차이점?
 
@@ -52,7 +52,7 @@ HTTP1.1 같은 도메인의 경우 커넥션이 제한 (브라우저마다 다�
 
 * QnA) `<script src="app.js" async></script>`와 같이 async 키워드를 스크립트 태그에 추가하면, 스크립트가 사용 가능해질 때까지 기다리는 동안 DOM 생성을 차단하지 말라고 브라우저에 지시하여 성능이 크게 향상된다고 알고 있는데요. `async` 키워드를 쓰는 경우와 쓰지말아야 하는 경우가 있나요? `DOM을 조작하거나 CSSOM을 조작하지 않는다면 async를 사용해볼 수 있나요?`
 
-> library를 로딩할 때에 `async` 키워드를 사용한다.
+> DOM을 컨트롤해야 하거나 interaction 관련이있는 스크립트는 비동기로 불러오지 않고, 독립적인 library를 로딩할 때에 `async` 키워드를 사용한다.
 
 * QnA) 점진적 HTML 전송 이란? 어떠한 방식으로 이루어 지는가? (TCP의 `slowstart` 특성으로 인해서 HTML의 전송이 점직적으로 발생하는 것인가요?)
 
