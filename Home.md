@@ -10,11 +10,11 @@ Before VS After
 TEST 도구 : LIGHT HOUSE를 사용!  
 
 * offscreen-images (화면에 보이지 않는 이미지 요청 케이스)
-* optimize-images (압축)
-* oversize-images (이미지가 큰데, 보이는 뷰는 작다. 이미지를 자른다)
+* optimize-images (이미지 최적화)
+* oversize-images (이미지가 큰데, 보이는 뷰는 작다.)
 
-* speed-index (화면에서 주요 컨텐츠가 사용자가 느낄 수 있는 로드 시점)
-* text-compression (텍스트가 압축되지 않은 것 같다)
+* speed-index (화면에서 주요 컨텐츠가 사용자가 느낄 수 있는 로드 시점 측정)
+* text-compression (텍스트의 압축)
 
 options
 * first-interavice
