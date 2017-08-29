@@ -1,5 +1,28 @@
 Web Performance
 ===============
+
+우리 프로젝트의 문제점과 해결 프로젝트를 진행하면서 생겨난 이슈들에 대한 해결 방안  
+문제점이 왜 일어났을까?  
+어떠한 방법으로 해결할 수 있을까?  
+Before VS After  
+
+
+TEST 도구 : LIGHT HOUSE를 사용!  
+
+* offscreen-images (화면에 보이지 않는 이미지 요청 케이스)
+* optimize-images (압축)
+* oversize-images (이미지가 큰데, 보이는 뷰는 작다. 이미지를 자른다)
+
+* speed-index (화면에서 주요 컨텐츠가 사용자가 느낄 수 있는 로드 시점)
+* text-compression (텍스트가 압축되지 않은 것 같다)
+
+options
+* first-interavice
+* first-meaningful
+
+국내 혹은 외국 유명사이트들을 분석해보자 !  
+외부의 사이트들은 혹시 어떠한 방법으로 해결 했는가?  
+
 * [Performance의 중요성](https://github.com/BoostCamp2-OZ/reservation-system/wiki/Performance%EC%9D%98-%EC%A4%91%EC%9A%94%EC%84%B1)
 * [Web Page 표시의 병목](https://github.com/BoostCamp2-OZ/reservation-system/wiki/Web-Page-%ED%91%9C%EC%8B%9C%EC%9D%98-%EB%B3%91%EB%AA%A9)
 * [HTTP 와 Connection Pool](https://github.com/BoostCamp2-OZ/reservation-system/wiki/HTTP%EC%99%80-Connection-Pool)
@@ -23,11 +46,9 @@ Web Performance
     - A, CNAME
     - 도메인 분산 vs 도메인 통합
 
-과제
----
-* 기존에 작성한 과제를 대상으로 성능 측정을 해보세요
-* 성능 개선 포인트를 찾아 반영하세요
-* 원하는 사이트를 대상으로 Audit을 진행해보고, 결과 리포트의 각 항목에 대해 조사 및 정리하세요
+QnA
+-----
+[QnA](https://github.com/BoostCamp2-OZ/reservation-system/wiki/QnA)
 
 참고자료
 ------
@@ -43,30 +64,3 @@ Web Performance
 
 
 * [Critical Rendering Path (구글)](https://developers.google.com/web/fundamentals/performance/critical-rendering-path/?hl=ko);
-
-
-
-
-### 앞으로 계획 
-
-우리 프로젝트의 문제점과 해결 프로젝트를 진행하면서 생겨난 이슈들에 대한 해결 방안  
-문제점이 왜 일어났을까?  
-어떠한 방법으로 해결할 수 있을까?  
-Before VS After  
-
-
-TEST 도구 : LIGHT HOUSE를 사용!  
-
-* offscreen-images (화면에 보이지 않는 이미지 요청 케이스)
-* optimize-images (압축)
-* oversize-images (이미지가 큰데, 보이는 뷰는 작다. 이미지를 자른다)
-
-* speed-index (화면에서 주요 컨텐츠가 사용자가 느낄 수 있는 로드 시점)
-* text-compression (텍스트가 압축되지 않은 것 같다)
-
-options
-* first-interavice
-* first-meaningful
-
-국내 혹은 외국 유명사이트들을 분석해보자 !  
-외부의 사이트들은 혹시 어떠한 방법으로 해결 했는가?  
