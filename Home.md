@@ -56,9 +56,9 @@ Web performance 측정 도구 : [LIGHTHOUSE](https://developers.google.com/web/t
 
 ### 참고자료
 ------
-* Google PageSpeed: https://developers.google.com/speed/pagespeed/
-* Google PageSpeed guide: https://developers.google.com/speed/docs/insights/about
-* Steve Sourders blog: https://stevesouders.com/
+* [Google PageSpeed](https://developers.google.com/speed/pagespeed/)
+* [Google PageSpeed guide](https://developers.google.com/speed/docs/insights/about)
+* [Steve Sourders blog](https://stevesouders.com/)
 
 * [your website design should load in 4seconds](https://www.hobo-web.co.uk/your-website-design-should-load-in-4-seconds/)
 * [how to achieve 100/100 in google page speed](https://moz.com/blog/how-to-achieve-100100-with-the-google-page-speed-test-tool)
