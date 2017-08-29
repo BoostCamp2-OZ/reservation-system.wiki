@@ -4,7 +4,7 @@ Web Performance
 [발표 PDF 파일](https://github.com/BoostCamp2-OZ/reservation-system/blob/B_OZ/etc/web-performance-oz.pdf)
 
 ### 주제 선정 이유
-* 우리 프로젝트의 문제점과 해결 프로젝트를 진행하면서 생겨난 이슈들에 대한 해결 방안  
+* 우리 팀프로젝트의 성능 문제점에 대한 고민  
 
 ### 각 주제에 대한 발표 순서
 * 문제점이 왜 일어났을까?  
