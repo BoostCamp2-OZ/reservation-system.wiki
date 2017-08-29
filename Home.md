@@ -16,7 +16,7 @@ Web performance 측정 도구 : [LIGHTHOUSE](https://developers.google.com/web/t
 
 ### Index
 * offscreen-images (화면에 보이지 않는 이미지 요청 케이스)
-* optimize-images (이미지 최적화)
+* [optimize-images (이미지 최적화)](https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/image-optimization?hl=ko)
 * oversize-images (이미지가 큰데, 보이는 뷰는 작다.)
 * speed-index (화면에서 주요 컨텐츠가 사용자가 느낄 수 있는 로드 시점 측정)
 * text-compression (텍스트의 압축)
@@ -67,3 +67,4 @@ Web performance 측정 도구 : [LIGHTHOUSE](https://developers.google.com/web/t
 * [웹사이트에 부스트를 달아보자!](https://www.slideshare.net/heungrae_kim/jco-frontend)
 * [Critical Rendering Path (구글)](https://developers.google.com/web/fundamentals/performance/critical-rendering-path/?hl=ko);
 * [VP, PSI](https://www.instartlogic.com/blog/perceptual-speed-index-psi-measuring-above-fold-visual-performance-web-pages)
+* [Gzip youtube](https://www.youtube.com/watch?v=whGwm0Lky2s&feature=youtu.be&t=14m11s&hl=ko)
