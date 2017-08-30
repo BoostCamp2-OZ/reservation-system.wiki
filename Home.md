@@ -1,7 +1,7 @@
 Web Performance
 ===============
 
-[발표 PDF 파일](https://github.com/BoostCamp2-OZ/reservation-system/blob/B_OZ/etc/web-performance-oz.pdf)
+[발표 PDF 파일](https://github.com/BoostCamp2-OZ/reservation-system/blob/B_OZ/etc/WEB성능_오주의마법사_최종3.pdf)
 
 ### 주제 선정 이유
 * 우리 팀프로젝트의 성능 문제점에 대한 고민  
